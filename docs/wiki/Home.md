@@ -17,3 +17,11 @@ flowchart LR
 | --- | --- |
 | [[Architecture]] | Catalog JSON, `match/match.ts` (`yes`/`check`/`no`), `scripts/sync_perkules.ts` signed webhook JSON |
 | [[Catalog-and-Perkus-MCP]] | 47 verified programs (`credit_max`, `traps`), `/mcp/perkus` tools, weekly freshness workflow |
+
+## Autonomous Handoff
+
+| Surface / Gate | Live State & Priority (`Project #16`) | Target / Command |
+| --- | --- | --- |
+| Catalog & Bundle | `47` verified perks (`CC0-1.0`) -> `dist/perks.json` | `node catalog/check.ts` |
+| Next Queue (`P1` -> `P2`) | `#27` Auto-route freshness -> `#19` 6 leads -> Monthly cap check -> `#9` Visual README | https://github.com/orgs/Colorado-Startups/projects/16 |
+| Parity & Type Checks | Node 24 TypeScript (`OPEN_FIELDS` + zero em/en dashes) | `node tools/checks.ts && node match/match.ts --self-test && npx tsc --noEmit` |
