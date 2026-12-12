@@ -1,18 +1,19 @@
 # Catalog and Perkus MCP
 
-`scripts/sync_perkules.ts` pins its schema to `Colorado-Startups/perkules` via `product.lock` and publishes clean offer metadata to the live `/mcp` discovery hub.
+`Perkus` (an AI agent character) connects founders to verified offers via `/mcp/perkus` (`search_perks`, `match_perks`, `compare_credits`, `check_traps`, `perk_details`), while `scripts/sync_perkules.ts` pushes signed JSON updates from `dist/perks.json` to the live `Perkules` Worker.
 
 ```mermaid
 flowchart LR
-  SRC["First-Party Vendor Pages"] --> REC["checked + source + capUsd + cardRequired"]
-  REC --> LOCK["product.lock (Pinned Perkules Commit)"]
-  LOCK --> EXP["47 Sanitized Offer Payloads"]
-  EXP --> MCP["/mcp search_perks + match_profile"]
+  SRC["First-Party Vendor Pages"] --> REC["source + checked + credit_max + traps.card_required"]
+  REC --> JSON["dist/perks.json"]
+  JSON --> SYNC["scripts/sync_perkules.ts (Webhook JSON)"]
+  JSON --> MCP["/mcp/perkus (5 MCP Tools)"]
+  WF["freshness.yml (Weekly Diff)"] --> REC
 ```
 
 | Policy | Rule | Enforced By |
 | --- | --- | --- |
-| **First-Party Only** | Official program URLs in `source` + recent `checked` date | `catalog/check.ts` |
-| **Public-Safe** | Zero `cs_*`, zero `evidence`, zero account/contact emails | `tools/checks.ts` |
-| **Transparent Traps** | Explicit `incorporatedRequired`, `needsPartner`, `cardRequired`, `traps` | `scripts/sync_perkules.ts` |
-| **Live Sync** | Scheduled + dispatch workflow keeps Worker hub current | `.github/workflows/sync-perkules.yml` |
+| **First-Party Only** | Official URLs in `source` + verified `checked` date; fields include `credit_max` & `traps` | `catalog/check.ts` |
+| **Weekly Freshness** | Scheduled diff flags vendor changes as review issues | `.github/workflows/freshness.yml` |
+| **Public-Safe & License** | Zero `cs_*`, zero `evidence`, zero non-example emails; `CC0-1.0` data / `0BSD` code | `tools/checks.ts` |
+| **Live Sync & AI Boundary** | `dist/perks.json` -> signed webhook JSON (`product.lock` pins `Perkules` ref); `Perkus` is an AI agent | `.github/workflows/sync-perkules.yml` |
