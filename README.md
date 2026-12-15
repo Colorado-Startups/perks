@@ -28,7 +28,7 @@ flowchart LR
 flowchart LR
   Catalog["catalog/programs.json (52 perks)"] --> Match["match/match.ts"]
   Catalog --> Bundle["scripts/export_bundle.ts -> dist/perks.json"]
-  Catalog --> Fresh["scripts/freshness.ts (72 URLs)"]
+  Catalog --> Fresh["scripts/freshness.ts (74 URLs)"]
   Catalog --> Perkus["Perkus MCP (AI agent)"]
   Profile["Founder profile JSON"] --> Match
   Match --> Perkus

@@ -551,10 +551,11 @@
     "other"
    ],
    "requirements": [
-    "Technology startup planning to seek venture funding soon with a working MVP and clear business model",
+    "For-profit technology startup planning to seek venture funding soon with a working MVP and clear business model",
     "Founded within the last 24 months",
     "Not yet received Google Cloud credits beyond the free trial",
-    "Company email matching a valid public company domain and Google Cloud Billing ID"
+    "Company email matching a valid public company domain and Google Cloud Billing ID",
+    "Google Cloud reviews and approves applications"
    ],
    "max_age_years": 2,
    "funding_rule": "none",
@@ -1813,10 +1814,11 @@
     "other"
    ],
    "requirements": [
-    "AI-first startup that uses or plans to use Gemini to deploy AI services as the foundation of its primary product",
+    "For-profit AI-first startup that uses or plans to use Gemini to deploy AI services as the foundation of its primary product",
     "VC-funded startup that raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months",
     "Founded within the last 5 years",
-    "Not yet received more than $5,000 in prior Google Cloud credits"
+    "Not yet received more than $5,000 in prior Google Cloud credits",
+    "Google Cloud reviews and approves applications"
    ],
    "max_age_years": 5,
    "funding_rule": "pre-Series B",
@@ -1827,16 +1829,16 @@
     "overage": "unknown",
     "trains_on_data": null,
     "other": [
-     "Third-party models such as Anthropic Claude in Model Garden are billed directly and excluded from credits",
+     "Third-party models in Model Garden and Marketplace are billed directly and excluded from credits",
      "Year 2 requires 80% out-of-pocket co-pay since credits cover 20% of spend",
      "Acceptance and AI tier placement are at Google Cloud sole discretion"
     ]
    },
-   "link": "https://cloud.google.com/startup/apply",
+   "link": "https://cloud.google.com/startup/apply?pt=AI#application-form",
    "source": "https://cloud.google.com/startup/ai",
    "checked": "2026-12-15",
    "apply_steps": [
-    "Confirm your product uses Gemini or Gemma as the foundation of its primary offering.",
+    "Confirm your startup uses or plans to use Gemini to deploy AI services as the foundation of its primary product.",
     "Confirm Pre-Seed or Seed funding within 5 years or Series A within 12 months.",
     "Open the AI startup program application link with your company Billing ID and apply."
    ]
@@ -1859,10 +1861,11 @@
     "other"
    ],
    "requirements": [
-    "VC-funded startup that raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months",
+    "For-profit VC-funded startup that raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months",
     "Founded within the last 5 years (stealth supported upon verification of funding)",
     "Not yet received more than $5,000 in prior Google Cloud credits",
-    "Working MVP, clear roadmap, verified company domain email, and valid Google Cloud Billing ID"
+    "Verified company domain email and valid Google Cloud Billing ID",
+    "Google Cloud reviews and approves applications"
    ],
    "max_age_years": 5,
    "funding_rule": "pre-Series B",
@@ -1905,10 +1908,11 @@
     "other"
    ],
    "requirements": [
-    "VC-funded Web3 project or blockchain startup ready to grow and scale",
+    "For-profit VC-funded Web3 project or blockchain startup ready to grow and scale",
     "Raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months (stealth supported upon verification)",
     "Founded within the last 5 years",
-    "Not yet received more than $5,000 in Google Cloud credits"
+    "Not yet received more than $5,000 in Google Cloud credits",
+    "Google Cloud reviews and approves applications"
    ],
    "max_age_years": 5,
    "funding_rule": "pre-Series B",
@@ -1924,7 +1928,7 @@
      "Excludes third-party Marketplace products and subscriptions"
     ]
    },
-   "link": "https://cloud.google.com/startup/apply",
+   "link": "https://cloud.google.com/startup/apply?pt=Web3#application-form",
    "source": "https://cloud.google.com/startup/web3",
    "checked": "2026-12-15",
    "apply_steps": [
