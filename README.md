@@ -1,6 +1,6 @@
 # Startup credits & Perkus MCP
 
-Find verified startup credits, check traps, and match your company in seconds across `47` verified programs (`checked` 2026-12-12) for cloud compute, GPUs, AI inference, dev tools, design, and finance. Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
+Find verified startup credits, check traps, and match your company in seconds across 47 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-12`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
 Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
 
@@ -19,7 +19,7 @@ flowchart LR
 | Door | Who it serves | Entrypoint |
 | --- | --- | --- |
 | **1. Apply (Founders)** | Startups matching credits by stage, funding, and trap rules | [GPU credits guide](guides/free-gpu-credits-for-founders.md) or `node match/match.ts match/examples/colorado-preseed-ai.json` |
-| **2. Perkus Sign Up (AI Host)** | Claude, OpenCode, Devin, Zed, Goose, Copilot, Gemini, and Codex users | Add remote HTTP `https://coloradostartups.org/mcp/perkus` or `/plugin install perkus@perkus` |
+| **2. Perkus Sign Up (AI Host)** | Claude, OpenCode, Devin, Zed, Goose, Copilot, Gemini, and Codex users | Add remote HTTP `https://coloradostartups.org/mcp/perkus` or install the [Claude plugin](#1-claude-desktop--claude-code) |
 | **3. Sync & Self-Host (Perkules)** | Downstream hubs and contributors syncing `dist/perks.json` | `node scripts/export_bundle.ts --check` and `node scripts/sync_perkules.ts --self-test` |
 
 ## Architecture
