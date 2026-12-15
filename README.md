@@ -1,12 +1,26 @@
 # Startup credits & Perkus MCP
 
-Find verified startup credits, check traps, and match your company in seconds.
+Find verified startup credits, check traps, and match your company in seconds across `47` verified programs (`checked` 2026-12-12) for cloud compute, GPUs, AI inference, dev tools, design, and finance. Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
 Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
 
-This repository holds 47 verified startup credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date.
+## Three doors
 
-Credits anyone can claim with no registered company (cloud free tiers and trials) live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
+```mermaid
+flowchart LR
+  SC["Colorado-Startups/startup-credits<br/>47 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
+  SC --> D2["Door 2: Connect Perkus<br/>(13+ AI Desktops & MCP)"]
+  SC --> D3["Door 3: Sync & Self-Host<br/>(Perkules product.lock)"]
+  D1 --> G["GPU Guide + match/match.ts"]
+  D2 --> MCP["coloradostartups.org/mcp/perkus"]
+  D3 --> PK["Colorado-Startups/perkules"]
+```
+
+| Door | Who it serves | Entrypoint |
+| --- | --- | --- |
+| **1. Apply (Founders)** | Startups matching credits by stage, funding, and trap rules | [GPU credits guide](guides/free-gpu-credits-for-founders.md) or `node match/match.ts match/examples/colorado-preseed-ai.json` |
+| **2. Perkus Sign Up (AI Host)** | Claude, OpenCode, Devin, Zed, Goose, Copilot, Gemini, and Codex users | Add remote HTTP `https://coloradostartups.org/mcp/perkus` or `/plugin install perkus@perkus` |
+| **3. Sync & Self-Host (Perkules)** | Downstream hubs and contributors syncing `dist/perks.json` | `node scripts/export_bundle.ts --check` and `node scripts/sync_perkules.ts --self-test` |
 
 ## Architecture
 
