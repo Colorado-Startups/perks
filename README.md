@@ -1,6 +1,6 @@
 # Startup credits & Perkus MCP
 
-Find verified startup credits, check traps, and match your company in seconds across 47 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-12`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
+Find verified startup credits, check traps, and match your company in seconds across 52 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-15`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
 Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
 
@@ -8,7 +8,7 @@ Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand
 
 ```mermaid
 flowchart LR
-  SC["Colorado-Startups/startup-credits<br/>47 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
+  SC["Colorado-Startups/startup-credits<br/>52 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
   SC --> D2["Door 2: Connect Perkus<br/>(13+ AI Desktops & MCP)"]
   SC --> D3["Door 3: Sync & Self-Host<br/>(Perkules product.lock)"]
   D1 --> G["GPU Guide + match/match.ts"]
@@ -26,9 +26,9 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  Catalog["catalog/programs.json (47 perks)"] --> Match["match/match.ts"]
+  Catalog["catalog/programs.json (52 perks)"] --> Match["match/match.ts"]
   Catalog --> Bundle["scripts/export_bundle.ts -> dist/perks.json"]
-  Catalog --> Fresh["scripts/freshness.ts (67 URLs)"]
+  Catalog --> Fresh["scripts/freshness.ts (74 URLs)"]
   Catalog --> Perkus["Perkus MCP (AI agent)"]
   Profile["Founder profile JSON"] --> Match
   Match --> Perkus
@@ -38,7 +38,7 @@ flowchart LR
 
 | Component | Purpose | Key files and commands |
 | --- | --- | --- |
-| `catalog/` | 47 verified perks across 2 buckets and 8 categories | `catalog/programs.json`, `node catalog/check.ts` |
+| `catalog/` | 52 verified perks across 2 buckets and 8 categories | `catalog/programs.json`, `node catalog/check.ts` |
 | `match/` | Zero-dependency matcher (`yes`, `check`, `no`) | `node match/match.ts match/examples/colorado-preseed-ai.json` |
 | `mcp/`, `plugins/perkus/` | **Perkus** (AI agent run by Colorado Startups, **Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**): read-only MCP and Claude plugin | `server.json`, `node mcp/stdio_server.ts` |
 | `scripts/`, `dist/` | Open-data `dist/perks.json` bundle, URL freshness monitor, and signed Perkules sync | `node scripts/export_bundle.ts --check`, `node scripts/sync_perkules.ts --self-test` |
@@ -51,19 +51,19 @@ flowchart LR
 
 | Bucket | Eligibility gate | Programs |
 | --- | --- | --- |
-| `incorporated` | Needs a registered company | 28 |
-| `funded_or_partner` | Needs outside funding, a partner code, or an invitation | 19 |
-| **Total** | **Verified catalog (`checked` 2026-12-12)** | **47** |
+| `incorporated` | Needs a registered company | 30 |
+| `funded_or_partner` | Needs outside funding, a partner code, or an invitation | 22 |
+| **Total** | **Verified catalog (`checked` 2026-12-15)** | **52** |
 
 ### Categories
 
 | Category | Covers | Programs |
 | --- | --- | --- |
-| `cloud-gpu` | Cloud VMs, bare-metal GPUs, and accelerated clusters | 28 |
+| `cloud-gpu` | Cloud VMs, bare-metal GPUs, and accelerated clusters | 31 |
 | `dev-tools` | Hosting, repos, databases, IDEs, and CI sandboxes | 8 |
-| `ai-inference` | Model APIs, voice AI, and generative media inference | 7 |
+| `ai-inference` | Model APIs, voice AI, and generative media inference | 8 |
+| `finance-legal` | Incorporation and business banking perks | 3 |
 | `design-productivity` | 3D CAD/CAM and team workspace tools | 2 |
-| `finance-legal` | Incorporation and business banking perks | 2 |
 | `analytics` | Product analytics and telemetry perks | 0 |
 | `security` | Compliance and security platform perks | 0 |
 | `other` | Other verified startup credit programs | 0 |

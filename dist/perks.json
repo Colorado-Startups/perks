@@ -526,6 +526,53 @@
   ]
  },
  {
+  "id": "google-start",
+  "program": "Google for Startups Cloud Program: Start tier",
+  "provider": "Google Cloud",
+  "bucket": "incorporated",
+  "category": "cloud-gpu",
+  "credit_first": 2000,
+  "credit_first_computed": false,
+  "credit_max": 2000,
+  "credit_max_computed": false,
+  "amount_note": "Up to $2,000 USD in Google Cloud credits valid for one year, plus $200 Google Skills credits and 12 months of Google Workspace Business Plus for new signups.",
+  "covers": [
+   "cpu",
+   "gpu",
+   "inference",
+   "other"
+  ],
+  "requirements": [
+   "For-profit technology startup planning to seek venture funding soon with a working MVP and clear business model",
+   "Founded within the last 24 months",
+   "Not yet received Google Cloud credits beyond the free trial",
+   "Company email matching a valid public company domain and Google Cloud Billing ID",
+   "Google Cloud reviews and approves applications"
+  ],
+  "max_age_years": 2,
+  "funding_rule": "none",
+  "term": "1 year",
+  "traps": {
+   "card_required": null,
+   "expiry": "Credits run for one year and apply only to eligible first-party pay-as-you-go Google Cloud Platform products",
+   "overage": "unknown",
+   "trains_on_data": null,
+   "other": [
+    "Excludes public or acquired companies, nonprofits, schools, government entities, agencies, consultancies, dev shops, and crypto mining",
+    "Excludes third-party Marketplace products, Model Garden third-party models, subscriptions, and pre-pay licenses",
+    "Workspace benefit requires not subscribing to paid Google Workspace within 90 days before applying"
+   ]
+  },
+  "link": "https://cloud.google.com/startup/apply",
+  "source": "https://cloud.google.com/startup/benefits",
+  "checked": "2026-12-15",
+  "apply_steps": [
+   "Create a Google Cloud account and Billing ID using a company email matching your public website.",
+   "Open the Google for Startups Cloud Program application page and select Start tier.",
+   "Submit your MVP, product roadmap, and incorporation details for Google Cloud review."
+  ]
+ },
+ {
   "id": "hyperstack-inception",
   "program": "Hyperstack lifetime discount for NVIDIA Inception members",
   "provider": "Hyperstack (NexGen Cloud)",
@@ -934,6 +981,50 @@
    "Open the program page and fill out the form.",
    "Submit it, then watch email for a request for more information.",
    "Reply promptly with the details asked."
+  ]
+ },
+ {
+  "id": "ramp-perks",
+  "program": "Ramp partner rewards",
+  "provider": "Ramp",
+  "bucket": "incorporated",
+  "category": "finance-legal",
+  "credit_first": 350,
+  "credit_first_computed": false,
+  "credit_max": 350,
+  "credit_max_computed": false,
+  "amount_note": "$350 in free Google Cloud credits listed on the Ramp Google Cloud reward page. Ramp also advertises access to over $350,000 in total partner rewards in the Ramp dashboard across third-party software and cloud partners.",
+  "covers": [
+   "cpu",
+   "gpu",
+   "inference",
+   "other"
+  ],
+  "requirements": [
+   "An approved Ramp business account to redeem offers inside the Ramp product dashboard",
+   "Registered company eligible for Ramp (US, Canada, UK, or EEA businesses)",
+   "Individual partner offers apply their own new-customer or billing rules"
+  ],
+  "max_age_years": null,
+  "funding_rule": "none",
+  "term": "varies by partner reward",
+  "traps": {
+   "card_required": null,
+   "expiry": null,
+   "overage": "unknown",
+   "trains_on_data": null,
+   "other": [
+    "Each reward partner sets its own new-customer eligibility and terms",
+    "Redemption happens inside the Ramp product dashboard after sign-up"
+   ]
+  },
+  "link": "https://ramp.com/rewards/google-cloud-platform",
+  "source": "https://ramp.com/rewards/google-cloud-platform",
+  "checked": "2026-12-15",
+  "apply_steps": [
+   "Open a free Ramp business account through Ramp for Startups or the reward page.",
+   "Wait for business verification and dashboard access approval.",
+   "Redeem the Google Cloud and partner rewards directly inside your Ramp product dashboard."
   ]
  },
  {
@@ -1695,6 +1786,147 @@
    "Open the GitHub for Startups partner list and find your investor, incubator or accelerator.",
    "Apply through that partner.",
    "Watch for the approval email, which GitHub says arrives within 2 to 3 business days."
+  ]
+ },
+ {
+  "id": "google-ai",
+  "program": "Google for Startups Cloud Program: AI tier (Scale AI)",
+  "provider": "Google Cloud",
+  "bucket": "funded_or_partner",
+  "category": "ai-inference",
+  "credit_first": 250000,
+  "credit_first_computed": false,
+  "credit_max": 350000,
+  "credit_max_computed": false,
+  "amount_note": "Up to $350,000 USD in Google Cloud credits over 2 years for AI-first startups (Year 1 covers 100% up to $250,000 USD; Year 2 covers 20% up to an additional $100,000 USD). Covers Gemini and Gemma models.",
+  "covers": [
+   "cpu",
+   "gpu",
+   "inference",
+   "other"
+  ],
+  "requirements": [
+   "For-profit AI-first startup that uses or plans to use Gemini to deploy AI services as the foundation of its primary product",
+   "VC-funded startup that raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months",
+   "Founded within the last 5 years",
+   "Not yet received more than $5,000 in prior Google Cloud credits",
+   "Google Cloud reviews and approves applications"
+  ],
+  "max_age_years": 5,
+  "funding_rule": "pre-Series B",
+  "term": "2 years",
+  "traps": {
+   "card_required": null,
+   "expiry": "Credits run over 2 years; Year 2 reimburses 20% of usage up to $100,000 USD",
+   "overage": "unknown",
+   "trains_on_data": null,
+   "other": [
+    "Third-party models in Model Garden and Marketplace are billed directly and excluded from credits",
+    "Year 2 requires 80% out-of-pocket co-pay since credits cover 20% of spend",
+    "Acceptance and AI tier placement are at Google Cloud sole discretion"
+   ]
+  },
+  "link": "https://cloud.google.com/startup/apply?pt=AI#application-form",
+  "source": "https://cloud.google.com/startup/ai",
+  "checked": "2026-12-15",
+  "apply_steps": [
+   "Confirm your startup uses or plans to use Gemini to deploy AI services as the foundation of its primary product.",
+   "Confirm Pre-Seed or Seed funding within 5 years or Series A within 12 months.",
+   "Open the AI startup program application link with your company Billing ID and apply."
+  ]
+ },
+ {
+  "id": "google-scale",
+  "program": "Google for Startups Cloud Program: Scale tier",
+  "provider": "Google Cloud",
+  "bucket": "funded_or_partner",
+  "category": "cloud-gpu",
+  "credit_first": 100000,
+  "credit_first_computed": false,
+  "credit_max": 200000,
+  "credit_max_computed": false,
+  "amount_note": "Up to $200,000 USD in Google Cloud credits over 2 years (Year 1 covers 100% up to $100,000 USD; Year 2 covers 20% up to an additional $100,000 USD), plus $500 Google Skills credits, up to $12,000 Enhanced Support credits, and $600 monthly Maps credits.",
+  "covers": [
+   "cpu",
+   "gpu",
+   "inference",
+   "other"
+  ],
+  "requirements": [
+   "For-profit VC-funded startup that raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months",
+   "Founded within the last 5 years (stealth supported upon verification of funding)",
+   "Not yet received more than $5,000 in prior Google Cloud credits",
+   "Verified company domain email and valid Google Cloud Billing ID",
+   "Google Cloud reviews and approves applications"
+  ],
+  "max_age_years": 5,
+  "funding_rule": "pre-Series B",
+  "term": "2 years",
+  "traps": {
+   "card_required": null,
+   "expiry": "Credits run over 2 years; Year 2 reimburses 20% of usage up to $100,000 USD",
+   "overage": "unknown",
+   "trains_on_data": null,
+   "other": [
+    "Year 2 requires 80% out-of-pocket co-pay since credits cover 20% of spend",
+    "Applies only to eligible first-party pay-as-you-go Google Cloud Platform products, excluding subscriptions and third-party models or Marketplace",
+    "Separate application required for the $600 monthly Google Maps Platform benefit"
+   ]
+  },
+  "link": "https://cloud.google.com/startup/apply",
+  "source": "https://cloud.google.com/startup/benefits",
+  "checked": "2026-12-15",
+  "apply_steps": [
+   "Confirm verifiable Pre-Seed or Seed funding within 5 years or Series A within 12 months.",
+   "Create a Google Cloud account and Billing ID using an email on your company domain.",
+   "Apply through the Google for Startups Cloud Program form with funding verification details."
+  ]
+ },
+ {
+  "id": "new-google-web3-scale",
+  "program": "Google for Startups Cloud Program: Web3 Scale tier",
+  "provider": "Google Cloud",
+  "bucket": "funded_or_partner",
+  "category": "cloud-gpu",
+  "credit_first": 100000,
+  "credit_first_computed": false,
+  "credit_max": 200000,
+  "credit_max_computed": false,
+  "amount_note": "Up to $200,000 USD over 2 years for Web3 projects and startups (Year 1 covers 100% up to $100,000 USD; Year 2 covers 20% up to an additional $100,000 USD), plus $12,000 Enhanced Support credits for one year and 12 months of Google Workspace Business Plus.",
+  "covers": [
+   "cpu",
+   "gpu",
+   "inference",
+   "other"
+  ],
+  "requirements": [
+   "For-profit VC-funded Web3 project or blockchain startup ready to grow and scale",
+   "Raised Pre-Seed or Seed within the last 5 years, or Series A within the last 12 months (stealth supported upon verification)",
+   "Founded within the last 5 years",
+   "Not yet received more than $5,000 in Google Cloud credits",
+   "Google Cloud reviews and approves applications"
+  ],
+  "max_age_years": 5,
+  "funding_rule": "pre-Series B",
+  "term": "2 years",
+  "traps": {
+   "card_required": null,
+   "expiry": "Credits run over 2 years; Enhanced Support credits run for one year",
+   "overage": "unknown",
+   "trains_on_data": null,
+   "other": [
+    "Cryptocurrency mining companies and projects distributing tokens contrary to local regulatory guidance are excluded",
+    "Year 2 covers 20% of usage up to $100,000 USD",
+    "Excludes third-party Marketplace products and subscriptions"
+   ]
+  },
+  "link": "https://cloud.google.com/startup/apply?pt=Web3#application-form",
+  "source": "https://cloud.google.com/startup/web3",
+  "checked": "2026-12-15",
+  "apply_steps": [
+   "Confirm Web3 compliance and verifiable Pre-Seed or Seed within 5 years or Series A within 12 months.",
+   "Open the Google Cloud Web3 startup program page and start the Scale tier application.",
+   "Submit your Google Cloud Billing ID, company domain email, and funding proof."
   ]
  },
  {
