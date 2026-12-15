@@ -13,7 +13,7 @@ flowchart TB
 
 | Module | Role | Verification |
 | --- | --- | --- |
-| `catalog/` | First-party verified JSON entries (`47` starter perks in `programs.json`) | `node catalog/check.ts` |
+| `catalog/` | First-party verified JSON entries (`52` starter perks in `programs.json`) | `node catalog/check.ts` |
 | `match/` | Returns `yes` / `check` / `no` founder eligibility verdicts | `node match/match.ts --self-test` |
 | `scripts/sync_perkules.ts` | Reads `dist/perks.json`, emits signed HMAC webhook JSON (`creditMaxUsd`) | `node scripts/sync_perkules.ts --self-test` |
 | `tools/` | `checks.ts` blocks `cs_*`, `evidence`, drafts, emails, dashes; `secret_scan.sh` scans secrets | `node tools/checks.ts` |
