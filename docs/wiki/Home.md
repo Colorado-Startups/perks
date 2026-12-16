@@ -24,5 +24,4 @@ flowchart LR
 | --- | --- | --- |
 | Catalog & Bundle | `52` verified perks (`CC0-1.0`, `checked` `2026-12-15`) -> `dist/perks.json` | `node catalog/check.ts` |
 | Next mini-plan (`P1`) | C7: freshness drift opens Issues with `GITHUB_TOKEN`, plus a monthly cap and trap PR (no board token needed) | https://github.com/orgs/Colorado-Startups/projects/16 |
-| Open bug (`P1`) | [`#40`](https://github.com/Colorado-Startups/perks/issues/40) `mcp-registry.yml` duplicate version | Bump `server.json` `version` |
 | Parity & Type Checks | Node 24 TypeScript (`OPEN_FIELDS` + zero em/en dashes) | `node tools/checks.ts && node match/match.ts --self-test && npx tsc --noEmit` |
