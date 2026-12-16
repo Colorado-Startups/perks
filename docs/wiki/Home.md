@@ -1,4 +1,4 @@
-# Startup Credits Wiki
+# Perks Wiki
 
 > Public (`CC0-1.0` content, `0BSD` code) catalog of `52` first-party verified startup credit programs, profile matcher, and `Perkus` (AI agent character) sync payloads for `Colorado-Startups/perkules`.
 
@@ -23,5 +23,5 @@ flowchart LR
 | Surface / Gate | Live State & Priority (`Project #16`) | Target / Command |
 | --- | --- | --- |
 | Catalog & Bundle | `52` verified perks (`CC0-1.0`, `checked` `2026-12-15`) -> `dist/perks.json` | `node catalog/check.ts` |
-| Next Queue (`P1`) | `#27` Auto-route weekly freshness diffs (awaiting org `PROJECT_BOARD_TOKEN`) | https://github.com/orgs/Colorado-Startups/projects/16 |
+| Next mini-plan (`P1`) | C7: freshness drift opens Issues with `GITHUB_TOKEN`, plus a monthly cap and trap PR (no board token needed) | https://github.com/orgs/Colorado-Startups/projects/16 |
 | Parity & Type Checks | Node 24 TypeScript (`OPEN_FIELDS` + zero em/en dashes) | `node tools/checks.ts && node match/match.ts --self-test && npx tsc --noEmit` |

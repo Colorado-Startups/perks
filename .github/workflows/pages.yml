@@ -1,7 +1,7 @@
 name: pages
 
-# Git Crafter's pages for this repo (SoulCraft-Org/git-crafter templates/ci/README.md): the Process page and the
-# Quality, Speed and Consumption page, built by Git Crafter's actions/pages and published to GitHub Pages. Dependabot
+# Bastion's pages for this repo (SoulCraft-Org/bastion templates/ci/README.md): the Process page and the
+# Quality, Speed and Consumption page, built by Bastion's actions/pages and published to GitHub Pages. Dependabot
 # bumps the pin with ci.yml's. A pull request builds the pages; only a push to main publishes.
 on:
   push:

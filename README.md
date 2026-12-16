@@ -1,4 +1,4 @@
-# Startup credits & Perkus MCP
+# Perks: startup credits & Perkus MCP
 
 Find verified startup credits, check traps, and match your company in seconds across 52 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-15`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
@@ -8,7 +8,7 @@ Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand
 
 ```mermaid
 flowchart LR
-  SC["Colorado-Startups/startup-credits<br/>52 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
+  SC["Colorado-Startups/perks<br/>52 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
   SC --> D2["Door 2: Connect Perkus<br/>(13+ AI Desktops & MCP)"]
   SC --> D3["Door 3: Sync & Self-Host<br/>(Perkules product.lock)"]
   D1 --> G["GPU Guide + match/match.ts"]
@@ -87,7 +87,7 @@ flowchart LR
 Install the standalone Perkus plugin from this repository's marketplace, or add the HTTP MCP directly:
 
 ```text
-/plugin marketplace add Colorado-Startups/startup-credits
+/plugin marketplace add Colorado-Startups/perks
 /plugin install perkus@perkus
 ```
 

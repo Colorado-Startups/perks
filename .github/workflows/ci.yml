@@ -1,6 +1,6 @@
 name: ci
 
-# The Git Crafter CI standard (SoulCraft-Org/git-crafter templates/ci/README.md): this repo calls Git Crafter's
+# The Bastion CI standard (SoulCraft-Org/bastion templates/ci/README.md): this repo calls Bastion's
 # reusable workflow, which runs each job on GitHub's standard hosted runners. Dependabot's github-actions entry bumps
 # the pin. short runs the text, catalog and matcher checks; standard runs the full-history secret scan.
 on:

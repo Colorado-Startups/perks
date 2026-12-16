@@ -24,7 +24,7 @@ const ROOT = path.dirname(path.dirname(path.resolve(fileURLToPath(import.meta.ur
 export const CATALOG_PATH = path.join(ROOT, 'catalog', 'programs.json');
 export const HASHES_FILE = path.join(ROOT, 'catalog', 'freshness-hashes.json');
 
-const USER_AGENT = 'ColoradoStartups-FreshnessCheck/1.0 (+https://github.com/Colorado-Startups/startup-credits)';
+const USER_AGENT = 'ColoradoStartups-FreshnessCheck/1.0 (+https://github.com/Colorado-Startups/perks)';
 const MAX_BODY_BYTES = 2_000_000;
 
 export class FreshnessError extends Error {

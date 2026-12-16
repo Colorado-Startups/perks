@@ -8,13 +8,13 @@
     "url": "https://coloradostartups.org"
   },
   "homepage": "https://coloradostartups.org/perks/",
-  "repository": "https://github.com/Colorado-Startups/startup-credits",
+  "repository": "https://github.com/Colorado-Startups/perks",
   "license": "CC0-1.0",
   "privacyPolicyUrl": "https://coloradostartups.org/privacy/",
-  "supportUrl": "https://github.com/Colorado-Startups/startup-credits/issues",
+  "supportUrl": "https://github.com/Colorado-Startups/perks/issues",
   "keywords": [
     "perkus",
-    "startup-credits",
+    "perks",
     "startup-perks",
     "gpu-credits",
     "cloud-credits",
