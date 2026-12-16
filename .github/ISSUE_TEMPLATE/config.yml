@@ -7,5 +7,5 @@ contact_links:
     url: https://github.com/SoulCraft-Org/pylon
     about: Programs requiring no registered company belong in SoulCraft-Org/pylon.
   - name: Security vulnerability
-    url: https://github.com/Colorado-Startups/startup-credits/security/advisories/new
+    url: https://github.com/Colorado-Startups/perks/security/advisories/new
     about: Report a security issue privately. Do not open a public issue.

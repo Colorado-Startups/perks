@@ -1,4 +1,4 @@
-# Dependabot bumps every action pin, the Git Crafter pins included, once a week in one pull request.
+# Dependabot bumps every action pin, the Bastion pins included, once a week in one pull request.
 version: 2
 updates:
   - package-ecosystem: github-actions

@@ -1,4 +1,4 @@
-### Startup Credits Wiki
+### Perks Wiki
 
 - [[Home]]
 - [[Architecture]]

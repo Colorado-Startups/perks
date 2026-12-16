@@ -20,7 +20,7 @@ flowchart LR
 | Add a verified credit or perk program | [Submit a Perk](.github/ISSUE_TEMPLATE/submit-perk.yml) |
 | Fix an amount, rule, trap, or broken URL | [Update a Perk](.github/ISSUE_TEMPLATE/update-perk.yml) |
 | Report broken code, matcher, or MCP behavior | [Bug report](.github/ISSUE_TEMPLATE/bug.yml) |
-| Report a security issue | [Security Advisory](https://github.com/Colorado-Startups/startup-credits/security/advisories/new) (never a public issue) |
+| Report a security issue | [Security Advisory](https://github.com/Colorado-Startups/perks/security/advisories/new) (never a public issue) |
 
 No-company cloud trials and free tiers belong in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon), not here.
 

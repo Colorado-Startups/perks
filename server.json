@@ -3,9 +3,9 @@
   "name": "io.github.Colorado-Startups/perkus",
   "title": "Perkus by Colorado Startups",
   "description": "Read-only Startup Perks & Credits MCP by Colorado Startups (Powered by Perkules).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
-    "url": "https://github.com/Colorado-Startups/startup-credits",
+    "url": "https://github.com/Colorado-Startups/perks",
     "source": "github"
   },
   "remotes": [

@@ -74,10 +74,28 @@ jobs:
             echo "::notice::Remote endpoint https://coloradostartups.org/mcp/perkus returned HTTP $code; skipping MCP Registry publish until it is live."
           fi
 
+      # The Registry rejects a duplicate version with HTTP 400, so an unchanged version is a no-op.
+      - name: Skip a version the Registry already lists
+        id: existing
+        if: steps.probe.outputs.http_code == '200'
+        shell: bash
+        run: |
+          set -euo pipefail
+          name="$(jq -r .name server.json)"
+          version="$(jq -r .version server.json)"
+          found="$(curl --fail --silent --show-error --max-time 15 --get \
+            --data-urlencode "search=$name" \
+            https://registry.modelcontextprotocol.io/v0/servers \
+            | jq -r --arg n "$name" --arg v "$version" '[.servers[].server | select(.name == $n and .version == $v)] | length')"
+          echo "found=$found" >> "$GITHUB_OUTPUT"
+          if [ "$found" != "0" ]; then
+            echo "::notice::$name@$version is already in the MCP Registry; bump server.json version to publish changes."
+          fi
+
       - name: Log in with GitHub OIDC
-        if: github.ref == 'refs/heads/main' && steps.probe.outputs.http_code == '200'
+        if: github.ref == 'refs/heads/main' && steps.probe.outputs.http_code == '200' && steps.existing.outputs.found == '0'
         run: ./mcp-publisher login github-oidc
 
       - name: Publish to the MCP Registry
-        if: github.ref == 'refs/heads/main' && steps.probe.outputs.http_code == '200'
+        if: github.ref == 'refs/heads/main' && steps.probe.outputs.http_code == '200' && steps.existing.outputs.found == '0'
         run: ./mcp-publisher publish
