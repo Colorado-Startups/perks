@@ -135,7 +135,7 @@ Add Perkus to Zed's `settings.json`:
 
 ### 5. Goose (Streamable HTTP)
 
-Add a Streamable HTTP extension in `~/.config/goose/config.yaml`:
+Add a `streamable_http` extension in `~/.config/goose/config.yaml`:
 
 ```yaml
 extensions:
@@ -189,7 +189,7 @@ Add Perkus to `~/.gemini/settings.json`:
 
 ### 8. More Supported AI Desktops (ChatGPT / Codex, Antigravity, Grok Build, M365 Copilot, LM Studio, AnythingLLM)
 
-Any streamable HTTP MCP desktop (`ChatGPT / Codex`, `Microsoft 365 Copilot`, `Antigravity`, `Grok Build`, `LM Studio`, `AnythingLLM`) connects to `https://coloradostartups.org/mcp/perkus` with no key, or runs `node mcp/stdio_server.ts` locally. Bard, Meta AI, and `.cn` endpoints stay excluded.
+Any Streamable HTTP MCP desktop (`ChatGPT / Codex`, `Microsoft 365 Copilot`, `Antigravity`, `Grok Build`, `LM Studio`, `AnythingLLM`) connects to `https://coloradostartups.org/mcp/perkus` with no key, or runs `node mcp/stdio_server.ts` locally.
 
 ### Local offline stdio runner
 
