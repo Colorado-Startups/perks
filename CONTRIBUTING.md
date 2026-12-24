@@ -32,7 +32,7 @@ No-company cloud trials and free tiers belong in [SoulCraft-Org/pylon](https://g
 | Label Colorado Startups arithmetic with `(computed here)` | Never credit computed sums to a provider |
 | No `cs_*` or `evidence` JSON keys, no application drafts, no emails | Public catalog only; `tools/checks.ts` rejects private data |
 | Zero em dashes (`\u2014`) and zero en dashes (`\u2013`) | `tools/checks.ts` and `catalog/check.ts` reject them |
-| Disclose **Perkus** as an AI agent run by Colorado Startups | Required wherever Perkus appears |
+| Disclose **Perkus** as an AI-powered Hero Agent run by Colorado Startups | Required wherever Perkus appears |
 | Sign off every commit with `git commit -s` | Required by `.github/dco.yml` |
 | Outbound license: CC0 1.0 (and 0BSD for code) | Inbound equals outbound ([`README.md`](README.md#license)) |
 

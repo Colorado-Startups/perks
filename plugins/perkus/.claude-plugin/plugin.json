@@ -1,8 +1,8 @@
 {
   "name": "perkus",
   "displayName": "Perkus by Colorado Startups",
-  "version": "1.0.0",
-  "description": "Perkus is an AI agent run by Colorado Startups. Read-only MCP server and skill for matching startup credits and perks.",
+  "version": "1.0.2",
+  "description": "Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data.",
   "author": {
     "name": "Colorado Startups",
     "url": "https://coloradostartups.org"

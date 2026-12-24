@@ -6,7 +6,7 @@
  *   node mcp/stdio_server.ts              run JSON-RPC 2.0 MCP server over stdin/stdout
  *   node mcp/stdio_server.ts --self-test  run protocol and tool self-tests; exits 0 on pass
  *
- * Perkus is an AI agent run by Colorado Startups. Read-only, stdlib only, no secrets or network calls.
+ * Perkus is an AI-powered Hero Agent run by Colorado Startups. Read-only, stdlib only, no secrets or network calls.
  */
 
 import fs from 'node:fs';
@@ -25,9 +25,9 @@ export const CATALOG_PATH = path.join(ROOT, 'catalog', 'programs.json');
 
 export const SERVER_NAME = 'perkus';
 export const SERVER_TITLE = 'Perkus by Colorado Startups';
-export const SERVER_VERSION = '1.0.0';
+export const SERVER_VERSION = '1.0.2';
 export const DISCLOSURE =
-  "Perkus is an AI agent run by Colorado Startups. Figures come from each provider's source page on its checked date; verify terms on the provider page before applying.";
+  "Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data. Figures come from each provider's source page on its checked date; verify terms on the provider page before applying.";
 export const SUPPORTED_PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'] as const;
 export const CATEGORIES = [
   'cloud-gpu',
@@ -50,7 +50,7 @@ export const TOOLS = [
   {
     name: 'match_perks',
     description:
-      'Match a startup profile against the Colorado Startups catalog using match/match.ts. Returns yes, check, or no verdicts with quoted requirements and apply steps. Perkus is an AI agent run by Colorado Startups.',
+      'Match a startup profile against the Colorado Startups catalog using match/match.ts. Returns yes, check, or no verdicts with quoted requirements and apply steps. Perkus is an AI-powered Hero Agent run by Colorado Startups.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -90,7 +90,7 @@ export const TOOLS = [
   {
     name: 'search_perks',
     description:
-      'Search and filter startup credit and perk programs by keyword, category, bucket, compute cover, funding rule, or minimum dollar cap. Perkus is an AI agent run by Colorado Startups.',
+      'Search and filter startup credit and perk programs by keyword, category, bucket, compute cover, funding rule, or minimum dollar cap. Perkus is an AI-powered Hero Agent run by Colorado Startups.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -113,7 +113,7 @@ export const TOOLS = [
   {
     name: 'compare_credits',
     description:
-      'Compare credit amounts, terms, eligibility rules, and traps side by side for 2 or more programs or a category. Perkus is an AI agent run by Colorado Startups.',
+      'Compare credit amounts, terms, eligibility rules, and traps side by side for 2 or more programs or a category. Perkus is an AI-powered Hero Agent run by Colorado Startups.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -133,7 +133,7 @@ export const TOOLS = [
   {
     name: 'check_traps',
     description:
-      'Inspect credit card requirements, expiry terms, overage billing, data training rules, and gotchas for programs. Perkus is an AI agent run by Colorado Startups.',
+      'Inspect credit card requirements, expiry terms, overage billing, data training rules, and gotchas for programs. Perkus is an AI-powered Hero Agent run by Colorado Startups.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -155,7 +155,7 @@ export const TOOLS = [
   {
     name: 'perk_details',
     description:
-      'Return the complete catalog record, apply steps, requirements, traps, and primary source links for one startup perk program. Perkus is an AI agent run by Colorado Startups.',
+      'Return the complete catalog record, apply steps, requirements, traps, and primary source links for one startup perk program. Perkus is an AI-powered Hero Agent run by Colorado Startups.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -756,8 +756,8 @@ export function selfTest(): number {
   const cases: [string, boolean][] = [
     ['Content-Length framed stdio request produces framed response', framedOut.chunks[0]?.startsWith('Content-Length: ') ?? false],
     [
-      'initialize returns serverInfo and AI agent disclosure',
-      (initRes.serverInfo as { name: string }).name === 'perkus' && String(initRes.instructions).includes('AI agent'),
+      'initialize returns serverInfo and Hero Agent disclosure',
+      (initRes.serverInfo as { name: string }).name === 'perkus' && String(initRes.instructions).includes('Hero Agent') && String(initRes.instructions).includes('powered by AI'),
     ],
     ['initialize negotiates supported older protocolVersion', initOlder.protocolVersion === '2024-11-05'],
     ['initialize does not echo arbitrary protocolVersion', initArb.protocolVersion === SUPPORTED_PROTOCOLS[0]],
