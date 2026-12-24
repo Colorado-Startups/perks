@@ -2,7 +2,7 @@
 
 Find verified startup credits, check traps, and match your company in seconds across 52 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-15`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
-Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
+Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) (`Colorado-Startups/brand@v5.10.0`, Decision 147) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
 
 ## Three doors
 
@@ -29,7 +29,7 @@ flowchart LR
   Catalog["catalog/programs.json (52 perks)"] --> Match["match/match.ts"]
   Catalog --> Bundle["scripts/export_bundle.ts -> dist/perks.json"]
   Catalog --> Fresh["scripts/freshness.ts (74 URLs)"]
-  Catalog --> Perkus["Perkus MCP (AI agent)"]
+  Catalog --> Perkus["Perkus MCP (Hero Agent)"]
   Profile["Founder profile JSON"] --> Match
   Match --> Perkus
   Perkus --> Apps["13+ AI Desktop Apps + Claude Plugin"]
@@ -40,7 +40,7 @@ flowchart LR
 | --- | --- | --- |
 | `catalog/` | 52 verified perks across 2 buckets and 8 categories | `catalog/programs.json`, `node catalog/check.ts` |
 | `match/` | Zero-dependency matcher (`yes`, `check`, `no`) | `node match/match.ts match/examples/colorado-preseed-ai.json` |
-| `mcp/`, `plugins/perkus/` | **Perkus** (AI agent run by Colorado Startups, **Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**): read-only MCP and Claude plugin | `server.json`, `node mcp/stdio_server.ts` |
+| `mcp/`, `plugins/perkus/` | **Perkus** (AI-powered Hero Agent run by Colorado Startups, **Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**): read-only MCP and Claude plugin | `server.json`, `node mcp/stdio_server.ts` |
 | `scripts/`, `dist/` | Open-data `dist/perks.json` bundle, URL freshness monitor, and signed Perkules sync | `node scripts/export_bundle.ts --check`, `node scripts/sync_perkules.ts --self-test` |
 | `guides/`, `program/` | GPU credits guide and Accelerator Program design | `guides/free-gpu-credits-for-founders.md`, `program/DESIGN.md` |
 | `tools/`, `quality/` | Text, JSON, dash, email, private-field, and secret gates | `node tools/checks.ts` |
@@ -70,7 +70,7 @@ flowchart LR
 
 ## Connect Perkus MCP (13+ Desktop Apps · Powered by Perkules)
 
-**Disclosure:** Perkus is an AI agent run by Colorado Startups, Powered by [Perkules](https://github.com/Colorado-Startups/perkules). It provides read-only access to `catalog/programs.json` and `match/match.ts` with no API key (`https://coloradostartups.org/mcp/perkus`).
+**Disclosure:** Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data (**Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**, no API key, `https://coloradostartups.org/mcp/perkus`).
 
 ### Tools exposed by Perkus
 

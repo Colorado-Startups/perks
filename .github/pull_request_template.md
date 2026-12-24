@@ -31,6 +31,6 @@ One line: what to revert or delete.
 - [ ] Zero em dashes and zero en dashes in any file
 - [ ] `dist/perks.json` rebuilt via `node scripts/export_bundle.ts` if `catalog/programs.json` changed
 - [ ] Every commit signed off with `git commit -s`
-- [ ] **Perkus** disclosed as an AI agent run by Colorado Startups wherever touched
+- [ ] **Perkus** disclosed as an AI-powered Hero Agent run by Colorado Startups wherever touched
 
 Fixes #
