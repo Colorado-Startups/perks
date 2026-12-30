@@ -2,7 +2,7 @@
 
 Find verified startup credits, check traps, and match your company in seconds across 52 verified credit and discount programs for cloud compute, GPUs, AI inference, dev tools, design, and finance. Every row comes from the provider's own page on its `checked` date (latest `2026-12-15`). Open-tier trials with no incorporated entity live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon).
 
-Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) (`Colorado-Startups/brand@v5.10.0`, Decision 147) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
+Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand/) ([`Colorado-Startups/brand@v6.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v6.1.0), Decisions 147 and 151 to 154; [`61797e5`](https://github.com/Colorado-Startups/brand/commit/61797e565d68f7ef5d9a32f456411a9963139d07), Decisions 155 and 156; docs head [`f52e518`](https://github.com/Colorado-Startups/brand/commit/f52e51812b95cf82a4bac42d84e92ac3d1a900e5)) | Tracking: [Project Board #16](https://github.com/orgs/Colorado-Startups/projects/16)
 
 ## Three doors
 

@@ -1,6 +1,6 @@
 # Perks Wiki
 
-> Public (`CC0-1.0` content, `0BSD` code) catalog of `52` first-party verified startup credit programs, profile matcher, and `Perkus` (AI-powered Hero Agent, `Colorado-Startups/brand@v5.10.0`, Decision 147) sync payloads for `Colorado-Startups/perkules`.
+> Public (`CC0-1.0` content, `0BSD` code) catalog of `52` first-party verified startup credit programs, profile matcher, and `Perkus` (AI-powered Hero Agent, Colorado-Startups/brand@v6.1.0, Decisions 147 and 151 to 154; 61797e5, Decisions 155 and 156; docs head f52e518) sync payloads for `Colorado-Startups/perkules`.
 
 ```mermaid
 flowchart LR
