@@ -5,7 +5,7 @@ description: Use Perkus, an AI-powered Hero Agent run by Colorado Startups, for 
 
 # Perkus by Colorado Startups
 
-Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data (**Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**). It serves read-only data from the `Colorado-Startups/perks` catalog (`https://coloradostartups.org/mcp/perkus` or local `node mcp/stdio_server.ts`) with no API key across 13+ supported AI Desktops (`ChatGPT / Codex`, `Claude`, `M365 Copilot`, `GitHub Copilot`, `Gemini`, `Antigravity`, `Grok Build`, `Devin`, `OpenCode`, `LM Studio`, `AnythingLLM`, `Goose`, and `Zed`).
+Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data (**Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**). It serves read-only data from the `Colorado-Startups/perks` catalog (`https://coloradostartups.org/mcp/perkules` via a free Colorado Startups OAuth 2.1 account, or local `node mcp/stdio_server.ts`) across 13+ supported AI Desktops (`ChatGPT / Codex`, `Claude`, `M365 Copilot`, `GitHub Copilot`, `Gemini`, `Antigravity`, `Grok Build`, `Devin`, `OpenCode`, `LM Studio`, `AnythingLLM`, `Goose`, and `Zed`).
 
 Credits anyone can get with no registered company (cloud free tiers and trials) live in [SoulCraft-Org/pylon](https://github.com/SoulCraft-Org/pylon), not here. Always point unincorporated or idea-stage founders there first.
 

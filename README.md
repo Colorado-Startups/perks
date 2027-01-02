@@ -8,18 +8,18 @@ Brand: [Colorado Startups brand guide](https://colorado-startups.github.io/brand
 
 ```mermaid
 flowchart LR
-  SC["Colorado-Startups/perks<br/>52 Verified Perks ($0 Keyless)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
+  SC["Colorado-Startups/perks<br/>52 Verified Perks (Open Catalog)"] --> D1["Door 1: Apply<br/>(Founders & CLI)"]
   SC --> D2["Door 2: Connect Perkus<br/>(13+ AI Desktops & MCP)"]
   SC --> D3["Door 3: Sync & Self-Host<br/>(Perkules product.lock)"]
   D1 --> G["GPU Guide + match/match.ts"]
-  D2 --> MCP["coloradostartups.org/mcp/perkus"]
+  D2 --> MCP["coloradostartups.org/mcp/perkules"]
   D3 --> PK["Colorado-Startups/perkules"]
 ```
 
 | Door | Who it serves | Entrypoint |
 | --- | --- | --- |
 | **1. Apply (Founders)** | Startups matching credits by stage, funding, and trap rules | [GPU credits guide](guides/free-gpu-credits-for-founders.md) or `node match/match.ts match/examples/colorado-preseed-ai.json` |
-| **2. Perkus Sign Up (AI Host)** | Claude, OpenCode, Devin, Zed, Goose, Copilot, Gemini, and Codex users | Add remote HTTP `https://coloradostartups.org/mcp/perkus` or install the [Claude plugin](#1-claude-desktop--claude-code) |
+| **2. Perkus Sign Up (AI Host)** | Claude, OpenCode, Devin, Zed, Goose, Copilot, Gemini, and Codex users | Add remote HTTP `https://coloradostartups.org/mcp/perkules` (free [Colorado Startups](https://coloradostartups.org/login/) OAuth 2.1 account) or install the [Claude plugin](#1-claude-desktop--claude-code) |
 | **3. Sync & Self-Host (Perkules)** | Downstream hubs and contributors syncing `dist/perks.json` | `node scripts/export_bundle.ts --check` and `node scripts/sync_perkules.ts --self-test` |
 
 ## Architecture
@@ -70,7 +70,7 @@ flowchart LR
 
 ## Connect Perkus MCP (13+ Desktop Apps · Powered by Perkules)
 
-**Disclosure:** Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data (**Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**, no API key, `https://coloradostartups.org/mcp/perkus`).
+**Disclosure:** Perkus is a Hero Agent run by Colorado Startups. It is read-only, powered by AI, can make mistakes, and answers only from Colorado startup perk catalog data (**Powered by [Perkules](https://github.com/Colorado-Startups/perkules)**, free [Colorado Startups](https://coloradostartups.org/login/) OAuth 2.1 account, `https://coloradostartups.org/mcp/perkules`).
 
 ### Tools exposed by Perkus
 
@@ -92,10 +92,10 @@ Install the standalone Perkus plugin from this repository's marketplace, or add 
 ```
 
 ```bash
-claude mcp add --transport http perkus https://coloradostartups.org/mcp/perkus
+claude mcp add --transport http perkus https://coloradostartups.org/mcp/perkules
 ```
 
-### 2. OpenCode (`mcp.servers` + `oauth: false`)
+### 2. OpenCode (`mcp.servers`)
 
 Add Perkus to `opencode.json`:
 
@@ -105,8 +105,7 @@ Add Perkus to `opencode.json`:
     "servers": {
       "perkus": {
         "type": "remote",
-        "url": "https://coloradostartups.org/mcp/perkus",
-        "oauth": false
+        "url": "https://coloradostartups.org/mcp/perkules"
       }
     }
   }
@@ -116,7 +115,7 @@ Add Perkus to `opencode.json`:
 ### 3. Devin (`devin mcp add -s user`)
 
 ```bash
-devin mcp add -s user perkus https://coloradostartups.org/mcp/perkus
+devin mcp add -s user perkus https://coloradostartups.org/mcp/perkules
 ```
 
 ### 4. Zed (`context_servers`)
@@ -127,7 +126,7 @@ Add Perkus to Zed's `settings.json`:
 {
   "context_servers": {
     "perkus": {
-      "url": "https://coloradostartups.org/mcp/perkus"
+      "url": "https://coloradostartups.org/mcp/perkules"
     }
   }
 }
@@ -141,7 +140,7 @@ Add a `streamable_http` extension in `~/.config/goose/config.yaml`:
 extensions:
   perkus:
     type: streamable_http
-    uri: https://coloradostartups.org/mcp/perkus
+    uri: https://coloradostartups.org/mcp/perkules
     enabled: true
 ```
 
@@ -154,7 +153,7 @@ Workspace `.vscode/mcp.json` (`servers`):
   "servers": {
     "perkus": {
       "type": "http",
-      "url": "https://coloradostartups.org/mcp/perkus"
+      "url": "https://coloradostartups.org/mcp/perkules"
     }
   }
 }
@@ -167,7 +166,7 @@ Global user `mcp.json` (`mcpServers`):
   "mcpServers": {
     "perkus": {
       "type": "http",
-      "url": "https://coloradostartups.org/mcp/perkus"
+      "url": "https://coloradostartups.org/mcp/perkules"
     }
   }
 }
@@ -181,7 +180,7 @@ Add Perkus to `~/.gemini/settings.json`:
 {
   "mcpServers": {
     "perkus": {
-      "httpUrl": "https://coloradostartups.org/mcp/perkus"
+      "httpUrl": "https://coloradostartups.org/mcp/perkules"
     }
   }
 }
@@ -189,7 +188,7 @@ Add Perkus to `~/.gemini/settings.json`:
 
 ### 8. More Supported AI Desktops (ChatGPT / Codex, Antigravity, Grok Build, M365 Copilot, LM Studio, AnythingLLM)
 
-Any Streamable HTTP MCP desktop (`ChatGPT / Codex`, `Microsoft 365 Copilot`, `Antigravity`, `Grok Build`, `LM Studio`, `AnythingLLM`) connects to `https://coloradostartups.org/mcp/perkus` with no key, or runs `node mcp/stdio_server.ts` locally.
+Any Streamable HTTP MCP desktop (`ChatGPT / Codex`, `Microsoft 365 Copilot`, `Antigravity`, `Grok Build`, `LM Studio`, `AnythingLLM`) connects to `https://coloradostartups.org/mcp/perkules` with a free Colorado Startups OAuth 2.1 account, or runs `node mcp/stdio_server.ts` locally.
 
 ### Local offline stdio runner
 

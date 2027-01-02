@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Colorado-Startups/perkus",
   "title": "Perkus by Colorado Startups",
-  "description": "Perkus, AI-powered Hero Agent run by Colorado Startups: read-only perks MCP (Powered by Perkules).",
-  "version": "1.0.2",
+  "description": "Perks MCP by Perkules (AI-powered Hero Agent, Colorado Startups). Free OAuth 2.1 login.",
+  "version": "1.0.3",
   "repository": {
     "url": "https://github.com/Colorado-Startups/perks",
     "source": "github"
@@ -11,7 +11,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://coloradostartups.org/mcp/perkus"
+      "url": "https://coloradostartups.org/mcp/perkules"
     }
   ]
 }
